@@ -53,7 +53,6 @@ from core.auth import LoginState as IrodaLoginState, build_auth_router as iroda_
 from core.config import BASE_URL as IRODA_BASE_URL
 from core.db import get_token as iroda_get_token, init_db as iroda_init_db
 from student import ROLE as IRODA_ROLE, handlers_daily, handlers_overall, handlers_semester
-from student.keyboards import main_keyboard as iroda_kb
 
 # 2. Muslima modulini yuklaymiz
 muslima_mod = load_isolated_module(
@@ -140,7 +139,7 @@ def start_http_server():
 
 
 # =========================
-# ASOSIY PORTAL MENYUSI
+# KLAVIATURALAR VA MENYULAR
 # =========================
 portal_router = Router()
 
@@ -157,6 +156,19 @@ back_to_portal_kb = ReplyKeyboardMarkup(
     keyboard=[[KeyboardButton(text="🏠 Bosh portalga qaytish")]],
     resize_keyboard=True,
 )
+
+
+def iroda_kb():
+    return ReplyKeyboardMarkup(
+        keyboard=[
+            [KeyboardButton(text="📊 Davomatni ko'rish")],
+            [KeyboardButton(text="📅 Kunlik davomat")],
+            [KeyboardButton(text="📈 Umumiy davomat")],
+            [KeyboardButton(text="🚪 Hisobdan chiqish")],
+            [KeyboardButton(text="🏠 Bosh portalga qaytish")],
+        ],
+        resize_keyboard=True,
+    )
 
 
 @portal_router.message(CommandStart())
