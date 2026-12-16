@@ -1,0 +1,1101 @@
+    <!DOCTYPE html>
+    <html lang="uz-UZ">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name='robots' content='noindex,follow' />
+        <meta name="csrf-param" content="_csrf-frontend">
+<meta name="csrf-token" content="cqysdjpTDbLbAsRwE1esseq8ncHBrL6JgAf4WdqWfrhC1N8pT2F554hI6RtFA-WEsO_ZkK_CisG4RZkelP8b1g==">
+        <title>O&#039;zlashtirish | HEMIS Student axborot tizimi</title>
+                <link href="/assets/1619872/css/bootstrap.css?v=1550073338" rel="stylesheet">
+<link href="/assets/73714b/drmonty-chosen/css/chosen.min.css?v=1466664695" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<link href="/assets/d5784b03/css/font-awesome.min.css?v=1477324374" rel="stylesheet">
+<link href="/assets/ceb7492/plugins/iCheck/flat/blue.css?v=1567066820" rel="stylesheet">
+<link href="/assets/ceb7492/dist/css/AdminLTE.min.css?v=1567066820" rel="stylesheet">
+<link href="/assets/ceb7492/dist/css/skins/skin-blue.min.css?v=1567066820" rel="stylesheet">
+<link href="/assets/a97ec833/css/checkBo.min.css?v=1784126982" rel="stylesheet">
+<link href="/assets/554ac6aa/toastr.min.css?v=1439176619" rel="stylesheet">
+<link href="/assets/a9686031/css/style.css?v=1789664381" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700,300italic,400italic,600italic" rel="stylesheet">
+<link href="/assets/66ad8997/css/front.css?v=1784126983" rel="stylesheet">
+<script>var globalMessages={"deleteItem":"Haqiqatan o‘chirmoqchimisiz?"};</script>    </head>
+    <body class="sidebar-mini skin-blue ">
+            <div class="wrapper">
+
+        
+<div id="modal" class="fade modal" role="dialog" tabindex="-1">
+<div class="modal-dialog modal-lg">
+<div class="modal-content">
+<div id="modalHeader" class="modal-header" style="opacity:1.00;">
+<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+Guruh jadvali ma’lumotlari
+</div>
+<div class="modal-body">
+<div id='modalContent'></div>
+</div>
+
+</div>
+</div>
+</div>    <header class="main-header">
+
+        <a class="logo" href="/"><span class="logo-lg">HEMIS Student</span></a>
+        <nav class="navbar navbar-static-top" role="navigation">
+
+            <a href="#" class="sidebar-toggle" data-toggle="push-menu" role="button">
+                <span class="sr-only">Toggle navigation</span>
+            </a>
+
+            <div class="navbar-custom-menu">
+
+                <ul class="nav navbar-nav">
+                                        <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                            O‘zbekcha                        </a>
+                        <ul class="dropdown-menu">
+                                                                                            <li>
+                                    <a href="/education/performance?semester=16&_pjax=%23admin-grid">
+                                        O‘zbekcha                                    </a>
+                                </li>
+                                                                                            <li>
+                                    <a href="/oz/education/performance?semester=16&_pjax=%23admin-grid">
+                                        Ўзбекча                                    </a>
+                                </li>
+                                                                                            <li>
+                                    <a href="/ru/education/performance?semester=16&_pjax=%23admin-grid">
+                                        Русский                                    </a>
+                                </li>
+                                                                                            <li>
+                                    <a href="/en/education/performance?semester=16&_pjax=%23admin-grid">
+                                        English                                    </a>
+                                </li>
+                                                                                                                                                                                                                    </ul>
+                    </li>
+                    <!-- <li>
+                    <a href="">
+                        <i class="fa fa-refresh"></i>
+                    </a>
+                </li>-->
+                    <li id="survey-badge-w0" class="survey-badge-menu" style="display:none;">
+    <a href="/student/survey" title="">
+        <i class="fa fa-clipboard"></i>
+        <span class="label label-danger survey-badge-count">0</span>
+    </a>
+</li>                    <li class="dropdown notifications-menu">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                            <i class="fa fa-bell-o"></i>
+                            <span class="label label-warning">38</span>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <ul class="menu">
+                                                                                                                        <li class="">
+                                                <a href="/message/my-messages?id=100353&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                    <li class="">
+                                                <a href="/message/my-messages?id=100179&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                    <li class="">
+                                                <a href="/message/my-messages?id=99682&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                    <li class="">
+                                                <a href="/message/my-messages?id=99171&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                    <li class="">
+                                                <a href="/message/my-messages?id=98954&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                    <li class="">
+                                                <a href="/message/my-messages?id=98499&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                    <li class="">
+                                                <a href="/message/my-messages?id=97458&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                    <li class="">
+                                                <a href="/message/my-messages?id=96571&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                                            </ul>
+                            </li>
+                            <li class="footer">
+                                <a href="/message/my-messages">Barchasini ko‘rish</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown  user-menu">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                            <img src="https://hemis.iiau.uz/static/crop/3/6/120_120_90_3609948902.jpg" class="user-image"
+                                 alt="Muxlisa Tuxtabayeva"/>
+                            <span class="user-name">TUXTABAYEVA M. A.</span>
+                            <span class="user-role">AX-2024/2028</span>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="/dashboard/profile">Profil</a>                            </li>
+                            <li>
+                                <a href="/student/personal-data">Shaxsiy ma'lumotlarim</a>                            </li>
+                            <li role="separator" class="divider"></li>
+                            <li>
+                                <a href="/dashboard/logout"><i class='fa fa-sign-out'></i> Chiqish</a>                            </li>
+                        </ul>
+
+
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+        <aside class="main-sidebar">
+    <section class="sidebar">
+        <ul class="sidebar-menu tree" data-widget="tree">
+                                            <li class="treeview menu-open">
+                    <a href="/education/time-table">
+                        <i class="fa fa-book"></i> <span>O'quv reja</span>
+                        <span class="pull-right-container"><i class="fa fa-angle-left pull-right"></i></span>
+                    </a>
+                    <ul class='treeview-menu' style="display:block">
+                                                    <li class="">
+                                <a href="/education/curriculum">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>O'quv reja</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/time-table">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Dars jadvali</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/exam-table">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Nazorat jadvali</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/subjects">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Fanlar resurslari</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/attendance">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Davomat</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/attendance-report">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Davomat hisoboti</span>
+                                </a>
+                            </li>
+                                                    <li class="active">
+                                <a href="/education/performance">
+                                    <i class="fa fa-circle"></i>
+                                    <span>O'zlashtirish</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/ptt">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Shaxsiy qaydnoma</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/test/exams">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Imtihonlar</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/academic-data">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Reyting daftarcha</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/subject-choose">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Fan tanlovi</span>
+                                </a>
+                            </li>
+                                            </ul>
+                </li>
+                                            <li class="treeview ">
+                    <a href="/retraining/application">
+                        <i class="fa fa-book"></i> <span>Qayta o'qish</span>
+                        <span class="pull-right-container"><i class="fa fa-angle-left pull-right"></i></span>
+                    </a>
+                    <ul class='treeview-menu' >
+                                                    <li class="">
+                                <a href="/retraining/application">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Ariza qayta o'qish</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/retraining/time-table">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Q.O'qish mashg'ulotlari</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/retraining/exam-table">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Q.O'qish nazorat jadvali</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/retraining/performance">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Q.O'qish o'zlashtirish</span>
+                                </a>
+                            </li>
+                                            </ul>
+                </li>
+                                            <li class="treeview ">
+                    <a href="/student/decree">
+                        <i class="fa fa-user"></i> <span>Talaba ma'lumoti</span>
+                        <span class="pull-right-container"><i class="fa fa-angle-left pull-right"></i></span>
+                    </a>
+                    <ul class='treeview-menu' >
+                                                    <li class="">
+                                <a href="/student/resume">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Rezyume</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/decree">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Buyruqlar</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/contract">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Shartnomalar</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/reference">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Ma'lumotnomalar</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/document">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Talaba hujjati</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/circulation-sheet">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Bitiruv varaqa</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/gpa">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Talaba GPA bali</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/foreign-certificate">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Fan sertifikatlari</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student-data/plagiarism">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Plagiat ma'lumotlari</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/personal-data">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Shaxsiy ma'lumotlar</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/graduate-qualifying">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Bitiruv ishi</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/social-activity">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Ijtimoiy faollik</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/grant-application">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Grant arizalar</span>
+                                </a>
+                            </li>
+                                            </ul>
+                </li>
+                                            <li class="treeview ">
+                    <a href="/student-data/contract">
+                        <i class="fa fa-money"></i> <span>Moliyaviy to'lov</span>
+                        <span class="pull-right-container"><i class="fa fa-angle-left pull-right"></i></span>
+                    </a>
+                    <ul class='treeview-menu' >
+                                                    <li class="">
+                                <a href="/student-data/contract">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Kontraktlar ro'yxati</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student-data/stipend">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Stipendiya hisobi</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student-data/rent">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Ijara shartnomalari</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student-data/residence">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>TTJ shartnomalari</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student-data/credit-module">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Kredit shartnomalari</span>
+                                </a>
+                            </li>
+                                            </ul>
+                </li>
+                                            <li class="treeview ">
+                    <a href="/message/my-messages">
+                        <i class="fa fa-envelope"></i> <span>Xabarlar</span>
+                        <span class="pull-right-container"><i class="fa fa-angle-left pull-right"></i></span>
+                    </a>
+                    <ul class='treeview-menu' >
+                                                    <li class="">
+                                <a href="/message/my-messages">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Mening xabarlarim</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/message/compose">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Xabar yaratish</span>
+                                </a>
+                            </li>
+                                            </ul>
+                </li>
+                                            <li class="treeview ">
+                    <a href="/dashboard/profile">
+                        <i class="fa fa-gear"></i> <span>Tizim</span>
+                        <span class="pull-right-container"><i class="fa fa-angle-left pull-right"></i></span>
+                    </a>
+                    <ul class='treeview-menu' >
+                                                    <li class="">
+                                <a href="/dashboard/profile">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Profil</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/dashboard/poll">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Hemis so'rovnoma</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/survey">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Global so'rovnoma</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/dashboard/logins">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Kirish tarixi</span>
+                                </a>
+                            </li>
+                                            </ul>
+                </li>
+                        <li class="">
+                <a href="https://unilibrary.uz/" target="_blank">
+                    <i class="fa fa-book"></i> <span>Elektron kutubxona</span>
+                </a>
+            </li>
+        </ul>
+    </section>
+</aside>
+
+        <div class="content-wrapper">
+    <section class="content-header">
+        <ul class="breadcrumb"><li><a href="/"><i class="fa fa-home"></i> Bosh sahifa</a></li>
+<li class="active">O&#039;zlashtirish</li>
+</ul>    </section>
+    <section class="content">
+        
+<div id="admin-grid" data-pjax-container=""><div class="info-box box-mini">
+    <div class="row">
+        <div class="col-sm-6">
+            <span class="info-box-icon bg-green"><i class="fa fa-files-o"></i></span>
+            <div class="info-box-content ">
+
+                <span class="info-box-number">
+                        AX-2024/2028                                            <span class="separator">/</span>
+                        O‘qimoqda                                                        </span>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="info-box-content no-margin text-right text-center-sm">
+                <label class="hidden visible-xs plabel">Semestr</label>
+                <ul class="pagination pagination-sm psemester ">
+                    <li class=" hidden-xs"><a href="#" class="plabel">2026-2027 / Semestr</a></li>
+                                            <li class="">
+                            <a href="/education/performance?semester=11&_pjax=%23admin-grid">1</a>
+                        </li>
+                                            <li class="">
+                            <a href="/education/performance?semester=12&_pjax=%23admin-grid">2</a>
+                        </li>
+                                            <li class="">
+                            <a href="/education/performance?semester=13&_pjax=%23admin-grid">3</a>
+                        </li>
+                                            <li class="">
+                            <a href="/education/performance?semester=14&_pjax=%23admin-grid">4</a>
+                        </li>
+                                            <li class="">
+                            <a href="/education/performance?semester=15&_pjax=%23admin-grid">5</a>
+                        </li>
+                                            <li class="active">
+                            <a href="/education/performance?semester=16&_pjax=%23admin-grid">6</a>
+                        </li>
+                                            <li class="">
+                            <a href="/education/performance?semester=17&_pjax=%23admin-grid">7</a>
+                        </li>
+                                            <li class="">
+                            <a href="/education/performance?semester=18&_pjax=%23admin-grid">8</a>
+                        </li>
+                                    </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="box box-success collapsed-box">
+        <div class="box-header with-border">
+            <h3 class="box-title ">1-semestr</h3>
+            <div class="box-tools pull-right">
+                <button type="button" class="btn btn-box-tool" data-widget="collapse"><i
+                            class="fa fa-plus"></i>
+                </button>
+            </div>
+        </div>
+        <div class="box-body no-padding">
+            <table class="table table-striped">
+                <thead>
+                                <tr>
+                    <th width="50px"></th>
+                    <th width="50%">Fanlar</th>
+                    <th>JN</th>
+                    <th>ON</th>
+                    <th>YN</th>
+                    <th>Umumiy</th>
+                </tr>
+                </thead>
+                <tbody>
+
+                                                    <tr>
+                        <td>1</td>
+                        <td>Hisob (Calculus) 1,2</td>
+                                                    <td>
+                                                                                                    44                                
+                                <a class="showModalButton" value="/education/performance?semester=11&amp;_pjax=%23admin-grid&amp;subject=1660&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    18.0                                                                <a class="showModalButton" value="/education/performance?semester=11&amp;_pjax=%23admin-grid&amp;subject=1660&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>24.0</td>
+                            <td>86.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>3</td>
+                        <td>Fizika 1,2</td>
+                                                    <td>
+                                                                                                    46                                
+                                <a class="showModalButton" value="/education/performance?semester=11&amp;_pjax=%23admin-grid&amp;subject=1662&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    19.0                                                                <a class="showModalButton" value="/education/performance?semester=11&amp;_pjax=%23admin-grid&amp;subject=1662&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>28.0</td>
+                            <td>93.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>5</td>
+                        <td>Dasturlash 1,2</td>
+                                                    <td>
+                                                                                                    45                                
+                                <a class="showModalButton" value="/education/performance?semester=11&amp;_pjax=%23admin-grid&amp;subject=1663&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    18.0                                                                <a class="showModalButton" value="/education/performance?semester=11&amp;_pjax=%23admin-grid&amp;subject=1663&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>25.0</td>
+                            <td>88.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>7</td>
+                        <td>Akademik yozuv </td>
+                                                    <td>
+                                                                                                    46                                
+                                <a class="showModalButton" value="/education/performance?semester=11&amp;_pjax=%23admin-grid&amp;subject=1664&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    16.0                                                                <a class="showModalButton" value="/education/performance?semester=11&amp;_pjax=%23admin-grid&amp;subject=1664&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>25.0</td>
+                            <td>87.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>9</td>
+                        <td>O'zbekistonning eng yangi tarixi</td>
+                                                    <td>
+                                                                                                    49                                
+                                <a class="showModalButton" value="/education/performance?semester=11&amp;_pjax=%23admin-grid&amp;subject=1665&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    19.0                                                                <a class="showModalButton" value="/education/performance?semester=11&amp;_pjax=%23admin-grid&amp;subject=1665&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>27.0</td>
+                            <td>95.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>11</td>
+                        <td>Xorijiy til 1,2</td>
+                                                    <td>
+                                                                                                    35                                
+                                <a class="showModalButton" value="/education/performance?semester=11&amp;_pjax=%23admin-grid&amp;subject=1730&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    18.0                                                                <a class="showModalButton" value="/education/performance?semester=11&amp;_pjax=%23admin-grid&amp;subject=1730&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>24.0</td>
+                            <td>77.0</td>
+                        
+                        
+                                            </tr>
+                
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="box box-success collapsed-box">
+        <div class="box-header with-border">
+            <h3 class="box-title ">2-semestr</h3>
+            <div class="box-tools pull-right">
+                <button type="button" class="btn btn-box-tool" data-widget="collapse"><i
+                            class="fa fa-plus"></i>
+                </button>
+            </div>
+        </div>
+        <div class="box-body no-padding">
+            <table class="table table-striped">
+                <thead>
+                                <tr>
+                    <th width="50px"></th>
+                    <th width="50%">Fanlar</th>
+                    <th>JN</th>
+                    <th>ON</th>
+                    <th>YN</th>
+                    <th>Umumiy</th>
+                </tr>
+                </thead>
+                <tbody>
+
+                                                    <tr>
+                        <td>1</td>
+                        <td>Hisob (Calculus) 1,2</td>
+                                                    <td>
+                                                                                                    41                                
+                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1660&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    19.0                                                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1660&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>30.0</td>
+                            <td>90.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>3</td>
+                        <td>Fizika 1,2</td>
+                                                    <td>
+                                                                                                    44                                
+                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1662&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    20.0                                                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1662&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>30.0</td>
+                            <td>94.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>5</td>
+                        <td>Dasturlash 1,2</td>
+                                                    <td>
+                                                                                                    47                                
+                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1663&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    19.0                                                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1663&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>24.0</td>
+                            <td>90.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>7</td>
+                        <td>Xorijiy til 1,2</td>
+                                                    <td>
+                                                                                                    44                                
+                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1730&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    18.0                                                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1730&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>29.0</td>
+                            <td>91.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>9</td>
+                        <td>Falsafa</td>
+                                                    <td>
+                                                                                                    35                                
+                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1752&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    17.0                                                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1752&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>22.0</td>
+                            <td>74.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>11</td>
+                        <td>Ma'lumotlar tuzilmasi va algoritmlar</td>
+                                                    <td>
+                                                                                                    46                                
+                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1753&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    16.0                                                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1753&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>25.0</td>
+                            <td>87.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>13</td>
+                        <td>Dinshunoslik</td>
+                                                    <td>
+                                                                                                    44                                
+                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1754&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    17.0                                                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1754&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>30.0</td>
+                            <td>91.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>15</td>
+                        <td>Dasturlash 1,2 (kurs loyihasi)</td>
+                                                    <td>
+                                                                                                    0                                
+                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1755&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    0                                                                <a class="showModalButton" value="/education/performance?semester=12&amp;_pjax=%23admin-grid&amp;subject=1755&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td></td>
+                            <td>90.0</td>
+                        
+                        
+                                            </tr>
+                
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="box box-success collapsed-box">
+        <div class="box-header with-border">
+            <h3 class="box-title ">3-semestr</h3>
+            <div class="box-tools pull-right">
+                <button type="button" class="btn btn-box-tool" data-widget="collapse"><i
+                            class="fa fa-plus"></i>
+                </button>
+            </div>
+        </div>
+        <div class="box-body no-padding">
+            <table class="table table-striped">
+                <thead>
+                                <tr>
+                    <th width="50px"></th>
+                    <th width="50%">Fanlar</th>
+                    <th>JN</th>
+                    <th>ON</th>
+                    <th>YN</th>
+                    <th>Umumiy</th>
+                </tr>
+                </thead>
+                <tbody>
+
+                                                    <tr>
+                        <td>1</td>
+                        <td>Chiziqli algebra</td>
+                                                    <td>
+                                                                                                    47                                
+                                <a class="showModalButton" value="/education/performance?semester=13&amp;_pjax=%23admin-grid&amp;subject=2392&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    15.0                                                                <a class="showModalButton" value="/education/performance?semester=13&amp;_pjax=%23admin-grid&amp;subject=2392&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>28.0</td>
+                            <td>90.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>3</td>
+                        <td>Ma’lumotlar bazasi</td>
+                                                    <td>
+                                                                                                    50                                
+                                <a class="showModalButton" value="/education/performance?semester=13&amp;_pjax=%23admin-grid&amp;subject=2393&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    18.0                                                                <a class="showModalButton" value="/education/performance?semester=13&amp;_pjax=%23admin-grid&amp;subject=2393&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>24.0</td>
+                            <td>92.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>5</td>
+                        <td>Elektronika va sxemalar 1</td>
+                                                    <td>
+                                                                                                    47                                
+                                <a class="showModalButton" value="/education/performance?semester=13&amp;_pjax=%23admin-grid&amp;subject=2394&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    20.0                                                                <a class="showModalButton" value="/education/performance?semester=13&amp;_pjax=%23admin-grid&amp;subject=2394&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>29.0</td>
+                            <td>96.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>7</td>
+                        <td>Diskret tuzilmalar</td>
+                                                    <td>
+                                                                                                    50                                
+                                <a class="showModalButton" value="/education/performance?semester=13&amp;_pjax=%23admin-grid&amp;subject=2395&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    20.0                                                                <a class="showModalButton" value="/education/performance?semester=13&amp;_pjax=%23admin-grid&amp;subject=2395&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>23.0</td>
+                            <td>93.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>9</td>
+                        <td>Kompyuter tarmoqlari</td>
+                                                    <td>
+                                                                                                    49                                
+                                <a class="showModalButton" value="/education/performance?semester=13&amp;_pjax=%23admin-grid&amp;subject=2396&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    19.0                                                                <a class="showModalButton" value="/education/performance?semester=13&amp;_pjax=%23admin-grid&amp;subject=2396&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>23.0</td>
+                            <td>91.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>11</td>
+                        <td>Ma’lumotlar bazasi (kurs loyihasi)</td>
+                                                    <td>
+                                                                                                    0                                
+                                <a class="showModalButton" value="/education/performance?semester=13&amp;_pjax=%23admin-grid&amp;subject=2414&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    0                                                                <a class="showModalButton" value="/education/performance?semester=13&amp;_pjax=%23admin-grid&amp;subject=2414&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td></td>
+                            <td>92.0</td>
+                        
+                        
+                                            </tr>
+                
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="box box-success collapsed-box">
+        <div class="box-header with-border">
+            <h3 class="box-title ">4-semestr</h3>
+            <div class="box-tools pull-right">
+                <button type="button" class="btn btn-box-tool" data-widget="collapse"><i
+                            class="fa fa-plus"></i>
+                </button>
+            </div>
+        </div>
+        <div class="box-body no-padding">
+            <table class="table table-striped">
+                <thead>
+                                <tr>
+                    <th width="50px"></th>
+                    <th width="50%">Fanlar</th>
+                    <th>JN</th>
+                    <th>ON</th>
+                    <th>YN</th>
+                    <th>Umumiy</th>
+                </tr>
+                </thead>
+                <tbody>
+
+                                                    <tr>
+                        <td>1</td>
+                        <td>Sun’iy intellekt asoslari</td>
+                                                    <td>
+                                                                                                    47                                
+                                <a class="showModalButton" value="/education/performance?semester=14&amp;_pjax=%23admin-grid&amp;subject=1171&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    19.0                                                                <a class="showModalButton" value="/education/performance?semester=14&amp;_pjax=%23admin-grid&amp;subject=1171&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>24.0</td>
+                            <td>90.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>3</td>
+                        <td>Ethical hacking (Madaniyatli xakkerlik)</td>
+                                                    <td>
+                                                                                                    43                                
+                                <a class="showModalButton" value="/education/performance?semester=14&amp;_pjax=%23admin-grid&amp;subject=1956&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    17.0                                                                <a class="showModalButton" value="/education/performance?semester=14&amp;_pjax=%23admin-grid&amp;subject=1956&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>28.0</td>
+                            <td>88.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>5</td>
+                        <td>Differensial tenglamalar</td>
+                                                    <td>
+                                                                                                    43                                
+                                <a class="showModalButton" value="/education/performance?semester=14&amp;_pjax=%23admin-grid&amp;subject=2520&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    20.0                                                                <a class="showModalButton" value="/education/performance?semester=14&amp;_pjax=%23admin-grid&amp;subject=2520&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>28.0</td>
+                            <td>91.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>7</td>
+                        <td>Kiberxavfsizlik asoslari</td>
+                                                    <td>
+                                                                                                    47                                
+                                <a class="showModalButton" value="/education/performance?semester=14&amp;_pjax=%23admin-grid&amp;subject=2521&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    19.0                                                                <a class="showModalButton" value="/education/performance?semester=14&amp;_pjax=%23admin-grid&amp;subject=2521&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>28.0</td>
+                            <td>94.0</td>
+                        
+                        
+                                            </tr>
+                                    <tr>
+                        <td>9</td>
+                        <td>Ehtimollik va statistika</td>
+                                                    <td>
+                                                                                                    42                                
+                                <a class="showModalButton" value="/education/performance?semester=14&amp;_pjax=%23admin-grid&amp;subject=2522&amp;type=11&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>
+                                                                                                    18.0                                                                <a class="showModalButton" value="/education/performance?semester=14&amp;_pjax=%23admin-grid&amp;subject=2522&amp;type=12&amp;detail=1" href="#" title="Kunlik baholash" modal-class="modal-small" data-pjax="1"><i class="fa fa-eye-slash"></i></a>                            </td>
+                            <td>20.0</td>
+                            <td>80.0</td>
+                        
+                        
+                                            </tr>
+                
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</div>    </section>
+</div>
+
+<footer class="main-footer">
+    <div class="hidden-xs">
+        <b>Dastur versiyasi</b> 1.9.71 /
+        <b>Yadro</b> 2.0.41.1 /
+        <b>Sana</b> 15.10.2026 08:06:39    </div>
+</footer>
+    </div>
+    
+    <script src="/assets/a9686031/js/jquery.js?v=1784126982"></script>
+<script src="/assets/a039600/yii.js?v=1614872704"></script>
+<script src="/assets/5aca798f/jquery.pjax.js?v=1768944404"></script>
+<script src="/assets/1619872/js/bootstrap.js?v=1550073338"></script>
+<script src="/assets/73714b/theia-sticky-sidebar/dist/theia-sticky-sidebar.min.js?v=1493119854"></script>
+<script src="/assets/ceb7492/plugins/iCheck/icheck.min.js?v=1567066820"></script>
+<script src="/assets/ceb7492/dist/js/adminlte.min.js?v=1567066820"></script>
+<script src="/assets/a97ec833/js/checkBo.min.js?v=1784126982"></script>
+<script src="/assets/554ac6aa/toastr.min.js?v=1439176619"></script>
+<script src="/assets/a9686031/js/ajax-modal-popup.js?v=1784126982"></script>
+<script src="/assets/a9686031/js/jquery.floatThead.min.js?v=1784126982"></script>
+<script src="/assets/a9686031/js/jquery.formatter.min.js?v=1784126982"></script>
+<script src="/assets/a9686031/js/scripts.js?v=1784126982"></script>
+<script src="/assets/a9686031/js/js.cookie.js?v=1784126982"></script>
+<script src="/assets/66ad8997/js/front.js?v=1784126983"></script>
+<script>(function() {
+    // SurveyModalWidget bilan bir xil kalitlar (QuizHelper::clientCacheKey()); versiya
+    // suffiksi — javob formati o'zgarganda eski cache darhol e'tiborsiz qoladi (30 daqiqa kutilmaydi).
+    var storageKey = 'survey_check_student_v2';
+    var lastCheckKey = 'survey_last_check_student_v2';
+    var cacheDuration = 1800000;
+    var badgeEl = document.getElementById('survey-badge-w0');
+    
+    if (!badgeEl) return;
+    
+    // Eski (versiyasiz) kalitlarni tozalash
+    try {
+        localStorage.removeItem('survey_check_student');
+        localStorage.removeItem('survey_last_check_student');
+    } catch(e) {}
+    
+    var countEl = badgeEl.querySelector('.survey-badge-count');
+    var linkEl = badgeEl.querySelector('a');
+    
+    // Muddati tugagan so'rovnomalar brauzer vaqti bo'yicha ham hisobga olinmaydi —
+    // cache oynasi ichida muddat tugasa badge darhol yo'qoladi.
+    function activeCount(data) {
+        if (data && Array.isArray(data.surveys)) {
+            var now = Date.now();
+            return data.surveys.filter(function(s) {
+                return !s.end_time || s.end_time > now;
+            }).length;
+        }
+        return (data && data.pending_count) || 0;
+    }
+    
+    function updateBadge(count) {
+        if (count > 0) {
+            countEl.textContent = count;
+            linkEl.setAttribute('title', count + ' ta javob berilmagan so\'rovnoma');
+            badgeEl.style.display = '';
+        } else {
+            badgeEl.style.display = 'none';
+        }
+    }
+    
+    // Cache'dan tekshirish
+    var now = Date.now();
+    var lastCheck = localStorage.getItem(lastCheckKey);
+    var cachedData = localStorage.getItem(storageKey);
+    
+    // Agar cache mavjud bo'lsa
+    if (cachedData && lastCheck && (now - parseInt(lastCheck)) < cacheDuration) {
+        try {
+            var data = JSON.parse(cachedData);
+            updateBadge(activeCount(data));
+        } catch(e) {}
+        return;
+    }
+    
+    // AJAX so'rov allaqachon yuborilayotganligini tekshirish (global flag)
+    // SurveyModalWidget ham shu flag'ni ishlatadi
+    if (window.surveyCheckInProgress && window.surveyCheckInProgress['student']) {
+        // Cache yangilanishini kutish
+        var waitForCache = setInterval(function() {
+            var updatedData = localStorage.getItem(storageKey);
+            if (updatedData) {
+                clearInterval(waitForCache);
+                try {
+                    var data = JSON.parse(updatedData);
+                    updateBadge(activeCount(data));
+                } catch(e) {}
+            }
+        }, 200);
+        
+        // 10 sekunddan keyin kutishni to'xtatish
+        setTimeout(function() { clearInterval(waitForCache); }, 10000);
+        return;
+    }
+    
+    // Global flag'ni qo'yish
+    window.surveyCheckInProgress = window.surveyCheckInProgress || {};
+    window.surveyCheckInProgress['student'] = true;
+    
+    // AJAX so'rov
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', '/student/survey-check', true);
+    xhr.setRequestHeader('X-Requested-With', 'XMLHttpRequest');
+    xhr.timeout = 15000;
+    
+    xhr.onload = function() {
+        window.surveyCheckInProgress['student'] = false;
+        
+        if (xhr.status === 200) {
+            try {
+                var response = JSON.parse(xhr.responseText);
+                
+                // Cache'ga saqlash
+                localStorage.setItem(storageKey, JSON.stringify(response));
+                localStorage.setItem(lastCheckKey, now.toString());
+                
+                updateBadge(activeCount(response));
+            } catch(e) {}
+        }
+    };
+    
+    xhr.onerror = function() {
+        window.surveyCheckInProgress['student'] = false;
+    };
+    
+    xhr.ontimeout = function() {
+        window.surveyCheckInProgress['student'] = false;
+    };
+    
+    xhr.send();
+})();
+(function () {
+    var url = '/keepalive/ping';
+    var interval = 4 * 60 * 1000;
+    function ping() {
+        try {
+            var xhr = new XMLHttpRequest();
+            xhr.open('GET', url + '?t=' + Date.now(), true);
+            xhr.withCredentials = true;
+            xhr.send();
+        } catch (e) {}
+    }
+    setInterval(function () {
+        if (!document.hidden) { ping(); }
+    }, interval);
+    document.addEventListener('visibilitychange', function () {
+        if (!document.hidden) { ping(); }
+    });
+})();</script>
+<script>jQuery(function ($) {
+jQuery(document).pjax("#admin-grid a", {"push":false,"replace":false,"timeout":false,"scrollTo":false,"container":"#admin-grid"});
+jQuery(document).off("submit", "#admin-grid form[data-pjax]").on("submit", "#admin-grid form[data-pjax]", function (event) {jQuery.pjax.submit(event, {"push":false,"replace":false,"timeout":false,"scrollTo":false,"container":"#admin-grid"});});
+jQuery('#modal').modal({"show":false,"keyboard":true});
+});</script>    </body>
+    </html>

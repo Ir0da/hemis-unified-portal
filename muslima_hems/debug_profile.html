@@ -1,0 +1,712 @@
+    <!DOCTYPE html>
+    <html lang="uz-UZ">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name='robots' content='noindex,follow' />
+        <meta name="csrf-param" content="_csrf-frontend">
+<meta name="csrf-token" content="v_e4W6vuECGBbCbYxtfyquQyhaX7glm1Z4fvUmGKBEXToIwi3Yd_eOpZF5-JvqvY1XvMks7zMeUo17AeFcJgDA==">
+        <title>Mening profilim | HEMIS Student axborot tizimi</title>
+                <link href="/assets/1619872/css/bootstrap.css?v=1550073338" rel="stylesheet">
+<link href="/assets/33cdff01/css/jquery.fileupload.css?v=1563584478" rel="stylesheet">
+<link href="/assets/c95f5dbc/css/upload-kit.min.css?v=1784126982" rel="stylesheet">
+<link href="/assets/73714b/drmonty-chosen/css/chosen.min.css?v=1466664695" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<link href="/assets/d5784b03/css/font-awesome.min.css?v=1477324374" rel="stylesheet">
+<link href="/assets/ceb7492/plugins/iCheck/flat/blue.css?v=1567066820" rel="stylesheet">
+<link href="/assets/ceb7492/dist/css/AdminLTE.min.css?v=1567066820" rel="stylesheet">
+<link href="/assets/ceb7492/dist/css/skins/skin-blue.min.css?v=1567066820" rel="stylesheet">
+<link href="/assets/a97ec833/css/checkBo.min.css?v=1784126982" rel="stylesheet">
+<link href="/assets/554ac6aa/toastr.min.css?v=1439176619" rel="stylesheet">
+<link href="/assets/a9686031/css/style.css?v=1789664381" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700,300italic,400italic,600italic" rel="stylesheet">
+<link href="/assets/66ad8997/css/front.css?v=1784126983" rel="stylesheet">
+<script>var inputmask_ae58c75c = {"clearIncomplete":false,"escapeChar":"|","greedy":true,"mask":"|+|9|98 99 999-99-99"};
+var globalMessages={"deleteItem":"Haqiqatan o‘chirmoqchimisiz?"};</script>    </head>
+    <body class="sidebar-mini skin-blue ">
+            <div class="wrapper">
+
+        
+<div id="modal" class="fade modal" role="dialog" tabindex="-1">
+<div class="modal-dialog modal-lg">
+<div class="modal-content">
+<div id="modalHeader" class="modal-header" style="opacity:1.00;">
+<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+Guruh jadvali ma’lumotlari
+</div>
+<div class="modal-body">
+<div id='modalContent'></div>
+</div>
+
+</div>
+</div>
+</div>    <header class="main-header">
+
+        <a class="logo" href="/"><span class="logo-lg">HEMIS Student</span></a>
+        <nav class="navbar navbar-static-top" role="navigation">
+
+            <a href="#" class="sidebar-toggle" data-toggle="push-menu" role="button">
+                <span class="sr-only">Toggle navigation</span>
+            </a>
+
+            <div class="navbar-custom-menu">
+
+                <ul class="nav navbar-nav">
+                                        <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                            O‘zbekcha                        </a>
+                        <ul class="dropdown-menu">
+                                                                                            <li>
+                                    <a href="/dashboard/profile">
+                                        O‘zbekcha                                    </a>
+                                </li>
+                                                                                            <li>
+                                    <a href="/oz/dashboard/profile">
+                                        Ўзбекча                                    </a>
+                                </li>
+                                                                                            <li>
+                                    <a href="/ru/dashboard/profile">
+                                        Русский                                    </a>
+                                </li>
+                                                                                            <li>
+                                    <a href="/en/dashboard/profile">
+                                        English                                    </a>
+                                </li>
+                                                                                                                                                                                                                    </ul>
+                    </li>
+                    <!-- <li>
+                    <a href="">
+                        <i class="fa fa-refresh"></i>
+                    </a>
+                </li>-->
+                    <li id="survey-badge-w1" class="survey-badge-menu" style="display:none;">
+    <a href="/student/survey" title="">
+        <i class="fa fa-clipboard"></i>
+        <span class="label label-danger survey-badge-count">0</span>
+    </a>
+</li>                    <li class="dropdown notifications-menu">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                            <i class="fa fa-bell-o"></i>
+                            <span class="label label-warning">30</span>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <ul class="menu">
+                                                                                                                        <li class="">
+                                                <a href="/message/my-messages?id=100332&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                    <li class="">
+                                                <a href="/message/my-messages?id=100158&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                    <li class="">
+                                                <a href="/message/my-messages?id=99672&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                    <li class="">
+                                                <a href="/message/my-messages?id=99161&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                    <li class="">
+                                                <a href="/message/my-messages?id=98955&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                    <li class="">
+                                                <a href="/message/my-messages?id=98500&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                    <li class="">
+                                                <a href="/message/my-messages?id=97459&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                    <li class="">
+                                                <a href="/message/my-messages?id=96572&folder=inbox">
+                                                    <i class="fa fa-envelope-o"></i> Bir kundan bo'lib o'tadigan yakuniy nazorat...                                                </a>
+                                            </li>
+                                                                                                            </ul>
+                            </li>
+                            <li class="footer">
+                                <a href="/message/my-messages">Barchasini ko‘rish</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown  user-menu">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                            <img src="https://hemis.iiau.uz/static/crop/1/6/120_120_90_1689054927.jpg" class="user-image"
+                                 alt="Nigina Toshkulova"/>
+                            <span class="user-name">TOSHKULOVA N. I.</span>
+                            <span class="user-role">AX-2024/2028</span>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="/dashboard/profile">Profil</a>                            </li>
+                            <li>
+                                <a href="/student/personal-data">Shaxsiy ma'lumotlarim</a>                            </li>
+                            <li role="separator" class="divider"></li>
+                            <li>
+                                <a href="/dashboard/logout"><i class='fa fa-sign-out'></i> Chiqish</a>                            </li>
+                        </ul>
+
+
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+        <aside class="main-sidebar">
+    <section class="sidebar">
+        <ul class="sidebar-menu tree" data-widget="tree">
+                                            <li class="treeview ">
+                    <a href="/education/time-table">
+                        <i class="fa fa-book"></i> <span>O'quv reja</span>
+                        <span class="pull-right-container"><i class="fa fa-angle-left pull-right"></i></span>
+                    </a>
+                    <ul class='treeview-menu' >
+                                                    <li class="">
+                                <a href="/education/curriculum">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>O'quv reja</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/time-table">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Dars jadvali</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/exam-table">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Nazorat jadvali</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/subjects">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Fanlar resurslari</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/attendance">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Davomat</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/attendance-report">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Davomat hisoboti</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/performance">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>O'zlashtirish</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/ptt">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Shaxsiy qaydnoma</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/test/exams">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Imtihonlar</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/academic-data">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Reyting daftarcha</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/education/subject-choose">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Fan tanlovi</span>
+                                </a>
+                            </li>
+                                            </ul>
+                </li>
+                                            <li class="treeview ">
+                    <a href="/retraining/application">
+                        <i class="fa fa-book"></i> <span>Qayta o'qish</span>
+                        <span class="pull-right-container"><i class="fa fa-angle-left pull-right"></i></span>
+                    </a>
+                    <ul class='treeview-menu' >
+                                                    <li class="">
+                                <a href="/retraining/application">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Ariza qayta o'qish</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/retraining/time-table">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Q.O'qish mashg'ulotlari</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/retraining/exam-table">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Q.O'qish nazorat jadvali</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/retraining/performance">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Q.O'qish o'zlashtirish</span>
+                                </a>
+                            </li>
+                                            </ul>
+                </li>
+                                            <li class="treeview ">
+                    <a href="/student/decree">
+                        <i class="fa fa-user"></i> <span>Talaba ma'lumoti</span>
+                        <span class="pull-right-container"><i class="fa fa-angle-left pull-right"></i></span>
+                    </a>
+                    <ul class='treeview-menu' >
+                                                    <li class="">
+                                <a href="/student/resume">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Rezyume</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/decree">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Buyruqlar</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/contract">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Shartnomalar</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/reference">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Ma'lumotnomalar</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/document">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Talaba hujjati</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/circulation-sheet">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Bitiruv varaqa</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/gpa">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Talaba GPA bali</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/foreign-certificate">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Fan sertifikatlari</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student-data/plagiarism">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Plagiat ma'lumotlari</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/personal-data">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Shaxsiy ma'lumotlar</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/graduate-qualifying">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Bitiruv ishi</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/social-activity">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Ijtimoiy faollik</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/grant-application">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Grant arizalar</span>
+                                </a>
+                            </li>
+                                            </ul>
+                </li>
+                                            <li class="treeview ">
+                    <a href="/student-data/contract">
+                        <i class="fa fa-money"></i> <span>Moliyaviy to'lov</span>
+                        <span class="pull-right-container"><i class="fa fa-angle-left pull-right"></i></span>
+                    </a>
+                    <ul class='treeview-menu' >
+                                                    <li class="">
+                                <a href="/student-data/contract">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Kontraktlar ro'yxati</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student-data/stipend">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Stipendiya hisobi</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student-data/rent">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Ijara shartnomalari</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student-data/residence">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>TTJ shartnomalari</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student-data/credit-module">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Kredit shartnomalari</span>
+                                </a>
+                            </li>
+                                            </ul>
+                </li>
+                                            <li class="treeview ">
+                    <a href="/message/my-messages">
+                        <i class="fa fa-envelope"></i> <span>Xabarlar</span>
+                        <span class="pull-right-container"><i class="fa fa-angle-left pull-right"></i></span>
+                    </a>
+                    <ul class='treeview-menu' >
+                                                    <li class="">
+                                <a href="/message/my-messages">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Mening xabarlarim</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/message/compose">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Xabar yaratish</span>
+                                </a>
+                            </li>
+                                            </ul>
+                </li>
+                                            <li class="treeview menu-open">
+                    <a href="/dashboard/profile">
+                        <i class="fa fa-gear"></i> <span>Tizim</span>
+                        <span class="pull-right-container"><i class="fa fa-angle-left pull-right"></i></span>
+                    </a>
+                    <ul class='treeview-menu' style="display:block">
+                                                    <li class="active">
+                                <a href="/dashboard/profile">
+                                    <i class="fa fa-circle"></i>
+                                    <span>Profil</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/dashboard/poll">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Hemis so'rovnoma</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/student/survey">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Global so'rovnoma</span>
+                                </a>
+                            </li>
+                                                    <li class="">
+                                <a href="/dashboard/logins">
+                                    <i class="fa fa-circle-o"></i>
+                                    <span>Kirish tarixi</span>
+                                </a>
+                            </li>
+                                            </ul>
+                </li>
+                        <li class="">
+                <a href="https://unilibrary.uz/" target="_blank">
+                    <i class="fa fa-book"></i> <span>Elektron kutubxona</span>
+                </a>
+            </li>
+        </ul>
+    </section>
+</aside>
+
+        <div class="content-wrapper">
+    <section class="content-header">
+        <ul class="breadcrumb"><li><a href="/"><i class="fa fa-home"></i> Bosh sahifa</a></li>
+<li class="active">TOSHKULOVA NIGINA IXTIYAR QIZI</li>
+</ul>    </section>
+    <section class="content">
+        
+<form id="w0" action="/dashboard/profile" method="post">
+<input type="hidden" name="_csrf-frontend" value="v_e4W6vuECGBbCbYxtfyquQyhaX7glm1Z4fvUmGKBEXToIwi3Yd_eOpZF5-JvqvY1XvMks7zMeUo17AeFcJgDA=="><div class="row">
+    <div class="col col-md-6">
+        <div class="box box-default">
+            <div class="box-header bg-gray">
+                <h3 class="box-title">Mening profilim </h3>
+            </div>
+            <div class="box-body">
+                <div class="row">
+                    <div class="col col-md-7">
+                        <div class="form-group field-formstudentprofile-first_name">
+<label class="control-label" for="formstudentprofile-first_name">Ismi º</label>
+<input type="text" id="formstudentprofile-first_name" class="form-control" name="FormStudentProfile[first_name]" value="NIGINA" disabled>
+
+<div class="help-block"></div>
+</div>                        <div class="form-group field-formstudentprofile-second_name">
+<label class="control-label" for="formstudentprofile-second_name">Familiya º</label>
+<input type="text" id="formstudentprofile-second_name" class="form-control" name="FormStudentProfile[second_name]" value="TOSHKULOVA" disabled>
+
+<div class="help-block"></div>
+</div>                        <div class="form-group field-formstudentprofile-login">
+<label class="control-label" for="formstudentprofile-login">Login</label>
+<input type="text" id="formstudentprofile-login" class="form-control" name="FormStudentProfile[login]" value="306241100054" disabled>
+
+<div class="help-block"></div>
+</div>                        <div class="form-group field-formstudentprofile-passport_number">
+<label class="control-label" for="formstudentprofile-passport_number">Pasport raqami</label>
+<input type="text" id="formstudentprofile-passport_number" class="form-control" name="FormStudentProfile[passport_number]" value="AD3462719" disabled>
+
+<div class="help-block"></div>
+</div>                        <div class="form-group field-formstudentprofile-email">
+<label class="control-label" for="formstudentprofile-email">Email</label>
+<input type="text" id="formstudentprofile-email" class="form-control" name="FormStudentProfile[email]" value="nigina1105a@gmail.com">
+
+<div class="help-block"></div>
+</div>                        <div class="form-group field-formstudentprofile-phone">
+<label class="control-label" for="formstudentprofile-phone">Talaba telefoni (+998 xx ххх-хх-хх)</label>
+<input type="text" id="formstudentprofile-phone" class="form-control" name="FormStudentProfile[phone]" value="+998917717225" data-plugin-inputmask="inputmask_ae58c75c">
+
+<div class="help-block"></div>
+</div>                        <br>
+                                                <div class="row checkbo">
+                            <div class="col col-md-12">
+                                <div class="form-group field-formstudentprofile-password">
+<label class="control-label cb-checkbox">Parolni o‘zgartirish<input type="checkbox" id="change_password" name="FormStudentProfile[change_password]" value="1"></label><input type="password" id="formstudentprofile-password" class="form-control" name="FormStudentProfile[password]" value="" disabled="disabled" placeholder="Yangi parol">
+<div class="help-block"></div>
+</div>                            </div>
+                            <div class="col col-md-12">
+                                <div class="form-group field-formstudentprofile-confirmation">
+<input type="password" id="formstudentprofile-confirmation" class="form-control" name="FormStudentProfile[confirmation]" value="" disabled="disabled" placeholder="Parol tasdig‘i">
+<div class="help-block"></div>
+</div>                            </div>
+                        </div>
+                    </div>
+                    <div class="col col-md-5">
+                                                    <label class="control-label">Rasm</label>
+                            <div class="upload-kit">
+                                <ul class="files ui-sortable">
+                                    <li class="upload-kit-item done image-item image">
+                                        <div class="img-wrapper">
+                                            <img src="https://hemis.iiau.uz/static/crop/1/6/120_140_90_1689054927.jpg"
+                                                 class="uploaded-image">
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                                            </div>
+                </div>
+
+            </div>
+                        <div class="box-footer text-right">
+                <button type="submit" class="btn btn-primary btn-flat">O‘zgartirish</button>            </div>
+        </div>
+    </div>
+    <div class="col col-md-3"></div>
+</div>
+</form>
+    </section>
+</div>
+
+<footer class="main-footer">
+    <div class="hidden-xs">
+        <b>Dastur versiyasi</b> 1.9.69 /
+        <b>Yadro</b> 2.0.41.1 /
+        <b>Sana</b> 08.10.2026 09:19:35    </div>
+</footer>
+    </div>
+    
+    <script src="/assets/a9686031/js/jquery.js?v=1784126982"></script>
+<script src="/assets/e92c9e57/js/load-image.all.min.js?v=1784126982"></script>
+<script src="/assets/33cdff01/js/vendor/jquery.ui.widget.js?v=1563584478"></script>
+<script src="/assets/33cdff01/js/jquery.iframe-transport.js?v=1563584478"></script>
+<script src="/assets/33cdff01/js/jquery.fileupload.js?v=1563584478"></script>
+<script src="/assets/33cdff01/js/jquery.fileupload-process.js?v=1563584478"></script>
+<script src="/assets/33cdff01/js/jquery.fileupload-image.js?v=1563584478"></script>
+<script src="/assets/33cdff01/js/jquery.fileupload-validate.js?v=1563584478"></script>
+<script src="/assets/c95f5dbc/js/upload-kit.min.js?v=1784660600"></script>
+<script src="/assets/a039600/yii.js?v=1614872704"></script>
+<script src="/assets/a039600/yii.validation.js?v=1614872704"></script>
+<script src="/assets/c12b3da6/jquery.inputmask.bundle.js?v=1511264783"></script>
+<script src="/assets/a039600/yii.activeForm.js?v=1614872704"></script>
+<script src="/assets/1619872/js/bootstrap.js?v=1550073338"></script>
+<script src="/assets/73714b/theia-sticky-sidebar/dist/theia-sticky-sidebar.min.js?v=1493119854"></script>
+<script src="/assets/ceb7492/plugins/iCheck/icheck.min.js?v=1567066820"></script>
+<script src="/assets/ceb7492/dist/js/adminlte.min.js?v=1567066820"></script>
+<script src="/assets/a97ec833/js/checkBo.min.js?v=1784126982"></script>
+<script src="/assets/554ac6aa/toastr.min.js?v=1439176619"></script>
+<script src="/assets/a9686031/js/ajax-modal-popup.js?v=1784126982"></script>
+<script src="/assets/a9686031/js/jquery.floatThead.min.js?v=1784126982"></script>
+<script src="/assets/a9686031/js/jquery.formatter.min.js?v=1784126982"></script>
+<script src="/assets/a9686031/js/scripts.js?v=1784126982"></script>
+<script src="/assets/a9686031/js/js.cookie.js?v=1784126982"></script>
+<script src="/assets/66ad8997/js/front.js?v=1784126983"></script>
+<script>(function() {
+    // SurveyModalWidget bilan bir xil kalitlar (QuizHelper::clientCacheKey()); versiya
+    // suffiksi — javob formati o'zgarganda eski cache darhol e'tiborsiz qoladi (30 daqiqa kutilmaydi).
+    var storageKey = 'survey_check_student_v2';
+    var lastCheckKey = 'survey_last_check_student_v2';
+    var cacheDuration = 1800000;
+    var badgeEl = document.getElementById('survey-badge-w1');
+    
+    if (!badgeEl) return;
+    
+    // Eski (versiyasiz) kalitlarni tozalash
+    try {
+        localStorage.removeItem('survey_check_student');
+        localStorage.removeItem('survey_last_check_student');
+    } catch(e) {}
+    
+    var countEl = badgeEl.querySelector('.survey-badge-count');
+    var linkEl = badgeEl.querySelector('a');
+    
+    // Muddati tugagan so'rovnomalar brauzer vaqti bo'yicha ham hisobga olinmaydi —
+    // cache oynasi ichida muddat tugasa badge darhol yo'qoladi.
+    function activeCount(data) {
+        if (data && Array.isArray(data.surveys)) {
+            var now = Date.now();
+            return data.surveys.filter(function(s) {
+                return !s.end_time || s.end_time > now;
+            }).length;
+        }
+        return (data && data.pending_count) || 0;
+    }
+    
+    function updateBadge(count) {
+        if (count > 0) {
+            countEl.textContent = count;
+            linkEl.setAttribute('title', count + ' ta javob berilmagan so\'rovnoma');
+            badgeEl.style.display = '';
+        } else {
+            badgeEl.style.display = 'none';
+        }
+    }
+    
+    // Cache'dan tekshirish
+    var now = Date.now();
+    var lastCheck = localStorage.getItem(lastCheckKey);
+    var cachedData = localStorage.getItem(storageKey);
+    
+    // Agar cache mavjud bo'lsa
+    if (cachedData && lastCheck && (now - parseInt(lastCheck)) < cacheDuration) {
+        try {
+            var data = JSON.parse(cachedData);
+            updateBadge(activeCount(data));
+        } catch(e) {}
+        return;
+    }
+    
+    // AJAX so'rov allaqachon yuborilayotganligini tekshirish (global flag)
+    // SurveyModalWidget ham shu flag'ni ishlatadi
+    if (window.surveyCheckInProgress && window.surveyCheckInProgress['student']) {
+        // Cache yangilanishini kutish
+        var waitForCache = setInterval(function() {
+            var updatedData = localStorage.getItem(storageKey);
+            if (updatedData) {
+                clearInterval(waitForCache);
+                try {
+                    var data = JSON.parse(updatedData);
+                    updateBadge(activeCount(data));
+                } catch(e) {}
+            }
+        }, 200);
+        
+        // 10 sekunddan keyin kutishni to'xtatish
+        setTimeout(function() { clearInterval(waitForCache); }, 10000);
+        return;
+    }
+    
+    // Global flag'ni qo'yish
+    window.surveyCheckInProgress = window.surveyCheckInProgress || {};
+    window.surveyCheckInProgress['student'] = true;
+    
+    // AJAX so'rov
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', '/student/survey-check', true);
+    xhr.setRequestHeader('X-Requested-With', 'XMLHttpRequest');
+    xhr.timeout = 15000;
+    
+    xhr.onload = function() {
+        window.surveyCheckInProgress['student'] = false;
+        
+        if (xhr.status === 200) {
+            try {
+                var response = JSON.parse(xhr.responseText);
+                
+                // Cache'ga saqlash
+                localStorage.setItem(storageKey, JSON.stringify(response));
+                localStorage.setItem(lastCheckKey, now.toString());
+                
+                updateBadge(activeCount(response));
+            } catch(e) {}
+        }
+    };
+    
+    xhr.onerror = function() {
+        window.surveyCheckInProgress['student'] = false;
+    };
+    
+    xhr.ontimeout = function() {
+        window.surveyCheckInProgress['student'] = false;
+    };
+    
+    xhr.send();
+})();
+(function () {
+    var url = '/keepalive/ping';
+    var interval = 4 * 60 * 1000;
+    function ping() {
+        try {
+            var xhr = new XMLHttpRequest();
+            xhr.open('GET', url + '?t=' + Date.now(), true);
+            xhr.withCredentials = true;
+            xhr.send();
+        } catch (e) {}
+    }
+    setInterval(function () {
+        if (!document.hidden) { ping(); }
+    }, interval);
+    document.addEventListener('visibilitychange', function () {
+        if (!document.hidden) { ping(); }
+    });
+})();</script>
+<script>jQuery(function ($) {
+jQuery("#formstudentprofile-phone").inputmask(inputmask_ae58c75c);
+jQuery('#w0').yiiActiveForm([{"id":"formstudentprofile-email","name":"email","container":".field-formstudentprofile-email","input":"#formstudentprofile-email","enableAjaxValidation":true,"validate":function (attribute, value, messages, deferred, $form) {yii.validation.email(value, messages, {"pattern":/^[a-zA-Z0-9!#$%&'*+\/=?^_`{|}~-]+(?:\.[a-zA-Z0-9!#$%&'*+\/=?^_`{|}~-]+)*@(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]*[a-zA-Z0-9])?\.)+[a-zA-Z0-9](?:[a-zA-Z0-9-]*[a-zA-Z0-9])?$/,"fullPattern":/^[^@]*<[a-zA-Z0-9!#$%&'*+\/=?^_`{|}~-]+(?:\.[a-zA-Z0-9!#$%&'*+\/=?^_`{|}~-]+)*@(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]*[a-zA-Z0-9])?\.)+[a-zA-Z0-9](?:[a-zA-Z0-9-]*[a-zA-Z0-9])?>$/,"allowName":false,"message":"Email amaldagi elektron pochta manzili emas","enableIDN":false,"skipOnEmpty":1});}},{"id":"formstudentprofile-phone","name":"phone","container":".field-formstudentprofile-phone","input":"#formstudentprofile-phone","enableAjaxValidation":true,"validate":function (attribute, value, messages, deferred, $form) {yii.validation.regularExpression(value, messages, {"pattern":/^[\+\(]{0,2}[998]{0,3}[\)]{0,1}[ ]{0,1}[0-9]{2}[- ]{0,1}[0-9]{3}[- ]{0,1}[0-9]{2}[- ]{0,1}[0-9]{2}$/,"not":false,"message":"Noto‘g‘ri mobil telefon raqami","skipOnEmpty":1});}},{"id":"formstudentprofile-password","name":"password","container":".field-formstudentprofile-password","input":"#formstudentprofile-password","enableAjaxValidation":true,"validate":function (attribute, value, messages, deferred, $form) {if ((function (attribute, value) {return $('#change_password').is(':checked');})(attribute, value)) { yii.validation.required(value, messages, {"message":"Parol bo'sh bo'lishi mumkin emas"}); }yii.validation.regularExpression(value, messages, {"pattern":/^(?=.*\d)(?=.*[A-Za-z]).{12,}$/,"not":false,"message":"Kamida 12 ta lotin harflari va raqamlardan iborat bo\u0027lishi kerak","skipOnEmpty":1});}},{"id":"formstudentprofile-confirmation","name":"confirmation","container":".field-formstudentprofile-confirmation","input":"#formstudentprofile-confirmation","enableAjaxValidation":true,"validate":function (attribute, value, messages, deferred, $form) {if ((function (attribute, value) {return $('#change_password').is(':checked');})(attribute, value)) { yii.validation.required(value, messages, {"message":"Parol tasdig‘i bo'sh bo'lishi mumkin emas"}); }yii.validation.compare(value, messages, {"operator":"==","type":"string","compareAttribute":"formstudentprofile-password","compareAttributeName":"FormStudentProfile[password]","message":"Tasdiqlash mos kelmadi"}, $form);}}], []);
+
+    $("#change_password").on("change", function () {
+        $("input[name='FormStudentProfile[password]'],input[name='FormStudentProfile[confirmation]']").attr("disabled", !this.checked);
+    })
+
+jQuery('#modal').modal({"show":false,"keyboard":true});
+});</script>    </body>
+    </html>
