@@ -36,9 +36,13 @@ logging.basicConfig(level=logging.INFO)
 
 muslima_router = Router()
 
-# Analitika va bildirishnomalarni router ga ulaymiz
 register_analytics(muslima_router)
 register_notifications(muslima_router)
+
+back_kb = ReplyKeyboardMarkup(
+    keyboard=[[KeyboardButton(text="🏠 Bosh portalga qaytish")]],
+    resize_keyboard=True
+)
 
 main_menu = ReplyKeyboardMarkup(
     keyboard=[
@@ -95,6 +99,7 @@ async def start_cmd(message: Message, state: FSMContext):
         await message.answer(
             "📊 <b>2-Bo‘lim (Baholar va Analitika)</b>\n\n"
             "HEMIS talaba ID raqamingizni kiriting:",
+            reply_markup=back_kb,
             parse_mode="HTML"
         )
         await state.set_state(AuthStates.login)
@@ -106,7 +111,8 @@ async def start_cmd(message: Message, state: FSMContext):
         save_last_position(user_id, section="login")
         await message.answer(
             "⚠️ HEMIS sessiyangiz eskirgan.\n\n"
-            "Qaytadan login va parol kiriting:"
+            "Qaytadan login kiriting:",
+            reply_markup=back_kb
         )
         await state.set_state(AuthStates.login)
         return
@@ -135,11 +141,11 @@ async def start_cmd(message: Message, state: FSMContext):
 async def process_login(message: Message, state: FSMContext):
     login = (message.text or "").strip()
     if not login:
-        await message.answer("❌ ID raqam bo‘sh bo‘lishi mumkin emas.")
+        await message.answer("❌ ID raqam bo‘sh bo‘lishi mumkin emas.", reply_markup=back_kb)
         return
 
     await state.update_data(login=login)
-    await message.answer("🔐 Endi HEMIS parolingizni kiriting:")
+    await message.answer("🔐 Endi HEMIS parolingizni kiriting:", reply_markup=back_kb)
     await state.set_state(AuthStates.password)
 
 
@@ -147,7 +153,7 @@ async def process_login(message: Message, state: FSMContext):
 async def process_password(message: Message, state: FSMContext):
     password = (message.text or "").strip()
     if not password:
-        await message.answer("❌ Parol bo‘sh bo‘lishi mumkin emas.")
+        await message.answer("❌ Parol bo‘sh bo‘lishi mumkin emas.", reply_markup=back_kb)
         return
 
     data = await state.get_data()
@@ -193,7 +199,7 @@ async def select_semester(message: Message):
     cookies = get_cookies(user_id)
 
     if not cookies:
-        await message.answer("⚠️ Avval bo‘limni tanlab HEMIS tizimiga kiring.")
+        await message.answer("⚠️ Avval bo‘limni tanlab HEMIS tizimiga kiring.", reply_markup=back_kb)
         return
 
     save_last_position(user_id, section="grades")
@@ -312,5 +318,6 @@ async def logout(message: Message, state: FSMContext):
     await state.clear()
     await message.answer(
         "🚪 HEMIS tizimidan muvaffaqiyatli chiqdingiz.\n\n"
-        "Keyingi kirishda login va parol so'raladi."
+        "Keyingi kirishda login va parol so'raladi.",
+        reply_markup=back_kb
     )

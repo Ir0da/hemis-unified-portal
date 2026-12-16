@@ -19,6 +19,7 @@ def main_keyboard():
             [KeyboardButton(text=BTN_DAILY)],
             [KeyboardButton(text=BTN_OVERALL)],
             [KeyboardButton(text=BTN_LOGOUT)],
+            [KeyboardButton(text="🏠 Bosh portalga qaytish")],
         ],
         resize_keyboard=True,
     )

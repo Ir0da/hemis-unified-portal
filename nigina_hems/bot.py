@@ -14,7 +14,7 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import (
     CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, KeyboardButton,
-    Message, ReplyKeyboardMarkup, ReplyKeyboardRemove,
+    Message, ReplyKeyboardMarkup,
 )
 
 import hemis
@@ -23,7 +23,6 @@ from hemis import AuthError, CaptchaError, HemisError
 logging.basicConfig(level=logging.INFO)
 router = Router()
 
-# Baza (parol SAQLANMAYDI)
 db = sqlite3.connect(os.path.join(os.path.dirname(os.path.abspath(__file__)), "users.db"))
 db.execute("""CREATE TABLE IF NOT EXISTS users (
     tg_id INTEGER PRIMARY KEY, cookies TEXT NOT NULL, my_group INTEGER)""")
@@ -55,6 +54,11 @@ def delete_user(tg_id: int):
 BTN_TODAY, BTN_TOMORROW = "📅 Bugungi jadval", "📆 Ertangi jadval"
 BTN_WEEK, BTN_PICK = "🗓 Haftalik jadval", "🔎 Kunni tanlash"
 BTN_GROUP, BTN_LOGOUT = "👥 Guruhim", "🚪 Chiqish"
+
+back_kb = ReplyKeyboardMarkup(
+    resize_keyboard=True,
+    keyboard=[[KeyboardButton(text="🏠 Bosh portalga qaytish")]]
+)
 
 start_kb = InlineKeyboardMarkup(inline_keyboard=[[
     InlineKeyboardButton(text="🔐 Kirish", callback_data="login"),
@@ -103,8 +107,8 @@ async def start(m: Message, state: FSMContext):
     if get_user(m.from_user.id):
         await m.answer("📅 <b>3-Bo'lim (Dars Jadvali)</b>\n\nMenyudan tanlang 👇", reply_markup=main_kb)
     else:
-        await m.answer("📅 <b>3-Bo'lim (Dars Jadvali)</b>\n\n"
-                       "Davom etish uchun HEMIS tizimiga kiring:", reply_markup=start_kb)
+        await m.answer("📅 <b>3-Bo'lim (Dars Jadvali)</b>", reply_markup=back_kb)
+        await m.answer("Davom etish uchun HEMIS tizimiga kiring:", reply_markup=start_kb)
 
 
 @router.message(Command("help"))
@@ -121,7 +125,7 @@ async def help_cb(c: CallbackQuery):
 @router.callback_query(F.data == "login")
 async def login_cb(c: CallbackQuery, state: FSMContext):
     await state.set_state(LoginForm.login)
-    await c.message.answer("HEMIS loginingizni yuboring:", reply_markup=ReplyKeyboardRemove())
+    await c.message.answer("HEMIS loginingizni yuboring:", reply_markup=back_kb)
     await c.answer()
 
 
@@ -129,7 +133,7 @@ async def login_cb(c: CallbackQuery, state: FSMContext):
 async def got_login(m: Message, state: FSMContext):
     await state.update_data(login=m.text.strip())
     await state.set_state(LoginForm.password)
-    await m.answer("Endi parolingizni yuboring (xabar darhol o'chiriladi):")
+    await m.answer("Endi parolingizni yuboring (xabar darhol o'chiriladi):", reply_markup=back_kb)
 
 
 @router.message(LoginForm.password, F.text)
@@ -263,5 +267,5 @@ async def group_set(c: CallbackQuery):
 @router.message(Command("logout"))
 async def logout(m: Message):
     delete_user(m.from_user.id)
-    await m.answer("Tizimdan chiqdingiz.", reply_markup=ReplyKeyboardRemove())
+    await m.answer("Tizimdan chiqdingiz.", reply_markup=back_kb)
     await m.answer("Qayta kirish uchun:", reply_markup=start_kb)

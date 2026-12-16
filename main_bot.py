@@ -43,6 +43,9 @@ def load_isolated_module(folder_path: str, file_name: str, module_alias: str):
 
 # 1. Iroda modulini yuklaymiz
 iroda_bot_dir = os.path.join(BASE_DIR, "iroda_hems", "hemis_bot")
+if not os.path.exists(iroda_bot_dir):
+    iroda_bot_dir = os.path.join(BASE_DIR, "iroda_hems")
+
 if iroda_bot_dir not in sys.path:
     sys.path.insert(0, iroda_bot_dir)
 
@@ -51,6 +54,7 @@ from core.config import BASE_URL as IRODA_BASE_URL
 from core.db import get_token as iroda_get_token, init_db as iroda_init_db
 from student import ROLE as IRODA_ROLE, handlers_daily, handlers_overall, handlers_semester
 from student.keyboards import main_keyboard as iroda_kb
+
 # 2. Muslima modulini yuklaymiz
 muslima_mod = load_isolated_module(
     os.path.join(BASE_DIR, "muslima_hems"), "bot.py", "muslima_bot_mod"
@@ -149,6 +153,11 @@ portal_kb = ReplyKeyboardMarkup(
     resize_keyboard=True,
 )
 
+back_to_portal_kb = ReplyKeyboardMarkup(
+    keyboard=[[KeyboardButton(text="🏠 Bosh portalga qaytish")]],
+    resize_keyboard=True,
+)
+
 
 @portal_router.message(CommandStart())
 @portal_router.message(F.text == "🏠 Bosh portalga qaytish")
@@ -157,7 +166,7 @@ async def portal_start(message: Message, state: FSMContext):
     await message.answer(
         "👋 <b>HEMIS Yagona Talabalar Portaliga xush kelibsiz!</b>\n\n"
         "Kerakli bo‘limni tanlang (har bir bo‘lim o‘z tizimi bilan ishlaydi):\n"
-        "<i>Istalgan vaqtda bosh menyuga qaytish uchun /start bosing.</i>",
+        "<i>Istalgan vaqtda bosh menyuga qaytish uchun /start yoki pastdagi tugmani bosing.</i>",
         reply_markup=portal_kb,
         parse_mode="HTML",
     )
@@ -169,7 +178,7 @@ async def open_iroda_section(message: Message, state: FSMContext):
     if iroda_get_token(message.from_user.id, IRODA_ROLE):
         await message.answer(
             "🎓 <b>1-Bo'lim (Davomat va Semestr)</b>\n\n"
-            "Siz tizimga kirgansiz. Kerakli amalni tanlang (bosh menyu uchun /start):",
+            "Siz tizimga kirgansiz. Kerakli amalni tanlang:",
             reply_markup=iroda_kb(),
             parse_mode="HTML",
         )
@@ -178,6 +187,7 @@ async def open_iroda_section(message: Message, state: FSMContext):
     await message.answer(
         "🎓 <b>1-Bo'lim (Davomat va Semestr)</b>\n\n"
         "HEMIS loginingizni (ID raqamingizni) kiriting:",
+        reply_markup=back_to_portal_kb,
         parse_mode="HTML",
     )
     await state.set_state(IrodaLoginState.waiting_for_login)
@@ -193,7 +203,7 @@ async def main():
     bot = Bot(token=token, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
     dp = Dispatcher(storage=MemoryStorage())
 
-    # 1. Umumiy portal va 1-bo'lim kirish tugmasi (birinchi o'rinda turishi shart)
+    # 1. Umumiy portal va orqaga qaytish tugmasi (birinchi o'rinda turishi shart)
     dp.include_router(portal_router)
 
     # 2. Iroda bo'limi routerlari
