@@ -88,7 +88,7 @@ def semester_keyboard():
     )
 
 
-@muslima_router.message(F.text == "📊 2-Bo'lim: Baholar va Analitika (Muslima)")
+@muslima_router.message(F.text == "📊 2-Bo'lim: Baholar va Analitika")
 async def start_cmd(message: Message, state: FSMContext):
     user_id = message.from_user.id
     await state.clear()

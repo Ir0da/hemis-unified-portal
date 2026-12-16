@@ -101,7 +101,7 @@ async def run(target: Message, uid: int, job):
     return None
 
 
-@router.message(F.text == "📅 3-Bo'lim: Dars Jadvali (Nigina)")
+@router.message(F.text == "📅 3-Bo'lim: Dars Jadvali")
 async def start(m: Message, state: FSMContext):
     await state.clear()
     if get_user(m.from_user.id):
