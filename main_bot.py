@@ -146,9 +146,9 @@ portal_router = Router()
 
 portal_kb = ReplyKeyboardMarkup(
     keyboard=[
-        [KeyboardButton(text="🎓 1-Bo'lim: Davomat va Semestr (Iroda)")],
-        [KeyboardButton(text="📊 2-Bo'lim: Baholar va Analitika (Muslima)")],
-        [KeyboardButton(text="📅 3-Bo'lim: Dars Jadvali (Nigina)")],
+        [KeyboardButton(text="🎓 1-Bo'lim: Davomat va Semestr ")],
+        [KeyboardButton(text="📊 2-Bo'lim: Baholar va Analitika")],
+        [KeyboardButton(text="📅 3-Bo'lim: Dars Jadvali ")],
     ],
     resize_keyboard=True,
 )
