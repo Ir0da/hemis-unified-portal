@@ -42,15 +42,15 @@ def load_isolated_module(folder_path: str, file_name: str, module_alias: str):
 
 
 # 1. Iroda modulini yuklaymiz
-import iroda_hems
-from iroda_hems import handlers_daily, handlers_overall, handlers_semester
-from iroda_hems.auth import LoginState as IrodaLoginState, build_auth_router as iroda_auth
-from iroda_hems.config import BASE_URL as IRODA_BASE_URL
-from iroda_hems.db import get_token as iroda_get_token, init_db as iroda_init_db
-from iroda_hems.keyboards import main_keyboard as iroda_kb
+iroda_bot_dir = os.path.join(BASE_DIR, "iroda_hems", "hemis_bot")
+if iroda_bot_dir not in sys.path:
+    sys.path.insert(0, iroda_bot_dir)
 
-IRODA_ROLE = getattr(iroda_hems, "ROLE", "student")
-
+from core.auth import LoginState as IrodaLoginState, build_auth_router as iroda_auth
+from core.config import BASE_URL as IRODA_BASE_URL
+from core.db import get_token as iroda_get_token, init_db as iroda_init_db
+from student import ROLE as IRODA_ROLE, handlers_daily, handlers_overall, handlers_semester
+from student.keyboards import main_keyboard as iroda_kb
 # 2. Muslima modulini yuklaymiz
 muslima_mod = load_isolated_module(
     os.path.join(BASE_DIR, "muslima_hems"), "bot.py", "muslima_bot_mod"
