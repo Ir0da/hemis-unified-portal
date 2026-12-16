@@ -28,7 +28,6 @@ from database import (
 
 from hemis import (
     hemis_auth,
-    check_cookies,
     get_semester_grades
 )
 
@@ -101,18 +100,6 @@ async def start_cmd(message: Message, state: FSMContext):
             "HEMIS talaba ID raqamingizni kiriting:",
             reply_markup=back_kb,
             parse_mode="HTML"
-        )
-        await state.set_state(AuthStates.login)
-        return
-
-    valid = await check_cookies(cookies)
-    if not valid:
-        delete_cookies(user_id)
-        save_last_position(user_id, section="login")
-        await message.answer(
-            "⚠️ HEMIS sessiyangiz eskirgan.\n\n"
-            "Qaytadan login kiriting:",
-            reply_markup=back_kb
         )
         await state.set_state(AuthStates.login)
         return
