@@ -146,9 +146,9 @@ portal_router = Router()
 
 portal_kb = ReplyKeyboardMarkup(
     keyboard=[
-        [KeyboardButton(text="🎓 1-Bo'lim: Davomat va Semestr ")],
+        [KeyboardButton(text="🎓 1-Bo'lim: Davomat va Semestr")],
         [KeyboardButton(text="📊 2-Bo'lim: Baholar va Analitika")],
-        [KeyboardButton(text="📅 3-Bo'lim: Dars Jadvali ")],
+        [KeyboardButton(text="📅 3-Bo'lim: Dars Jadvali")],
     ],
     resize_keyboard=True,
 )
@@ -172,7 +172,7 @@ async def portal_start(message: Message, state: FSMContext):
     )
 
 
-@portal_router.message(F.text == "🎓 1-Bo'lim: Davomat va Semestr (Iroda)")
+@portal_router.message(F.text == "🎓 1-Bo'lim: Davomat va Semestr")
 async def open_iroda_section(message: Message, state: FSMContext):
     await state.clear()
     if iroda_get_token(message.from_user.id, IRODA_ROLE):
@@ -203,7 +203,7 @@ async def main():
     bot = Bot(token=token, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
     dp = Dispatcher(storage=MemoryStorage())
 
-    # 1. Umumiy portal va orqaga qaytish tugmasi (birinchi o'rinda turishi shart)
+    # 1. Umumiy portal va orqaga qaytish tugmasi
     dp.include_router(portal_router)
 
     # 2. Iroda bo'limi routerlari
