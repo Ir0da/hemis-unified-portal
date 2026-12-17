@@ -1,63 +1,84 @@
-# IIAU Student — HEMIS Yagona Talabalar Portali
+<div align="center">
 
-**O‘zbekiston xalqaro islom akademiyasi (IIAU)** talabalari uchun **Davomat**, **Baholar va GPA analitikasi** hamda **Dars jadvalini** bitta joyda birlashtirgan yagona Telegram bot tizimi.
+# 🎓 IIAU Student — HEMIS Yagona Talabalar Portali
 
----
+### *O‘zbekiston xalqaro islom akademiyasi (IIAU) talabalari uchun yagona Telegram ekotizimi*
 
-## Loyiha haqida
+**Davomat** • **Baholar & GPA analitikasi** • **Dars jadvali** — barchasi bitta qulay botda!
 
-**HEMIS Yagona Talabalar Portali (`IIAU Student`)** — bu uchta alohida modulni bitta qulay Telegram botga birlashtirgan loyiha. Talaba istalgan vaqtda `/start` buyrug‘i yoki **«Bosh portalga qaytish»** tugmasi orqali uchala bo‘lim orasida tez va oson o‘tishi mumkin:
+<br/>
 
-1. **1-Bo‘lim: Davomat va Semestr** (`iroda_hems`)
-2. **2-Bo‘lim: Baholar va Analitika** (`muslima_hems`)
-3. **3-Bo‘lim: Dars Jadvali** (`nigina_hems`)
+<p>
+  <a href="https://t.me/iiau_talaba_bot" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram%20Bot-@iiau__talaba__bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bot" />
+  </a>
+  <a href="https://hemis-unified-portal.onrender.com" target="_blank">
+    <img src="https://img.shields.io/badge/Server-24%2F7%20Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render Server" />
+  </a>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
+</p>
 
----
+<br/>
 
-## Asosiy imkoniyatlar
+[🤖 Botga kirish](https://t.me/iiau_talaba_bot) &nbsp;|&nbsp;
+[✨ Imkoniyatlar](#-asosiy-imkoniyatlar) &nbsp;|&nbsp;
+[📸 Skrinshotlar](#-botdan-skrinshotlar) &nbsp;|&nbsp;
+[📂 Tuzilma](#-loyiha-tuzilmasi) &nbsp;|&nbsp;
+[⚙️ Ishga tushirish](#%EF%B8%8F-ishga-tushirish) &nbsp;|&nbsp;
+[👥 Jamoa](#-jamoa)
 
-### 1. Davomat va Semestr
-- Semestr bo‘yicha umumiy va **fanlar kesimidagi** qoldirilgan dars soatlari.
-- **Kunlik davomat:** Bugun, Kecha, Oxirgi 7 kun yoki istalgan sanani kiritib tekshirish.
-- Har bir bo‘limdan asosiy menyuga tez qaytish uchun **«Bosh portalga qaytish»** tugmasi.
-
-### 2. Baholar va Analitika
-- HEMIS tizimiga xavfsiz kirish va semestrlar bo‘yicha (1–5 semestr) barcha fanlar ballari (**JN, ON, YN, UM, Baho**).
-- **`matplotlib`** yordamida chizilgan vizual grafiklar:
-  - Semestrlar bo‘yicha **GPA o‘sish dinamikasi**.
-  - **Baholar taqsimoti** (5, 4, 3 va yiqilgan fanlar soni).
-- **Umumiy analitika:** Kredit bo‘yicha GPA, baholangan fanlar va jami kreditlar soni, oxirgi semestrdagi o‘zgarish, eng kuchli va eng zaif fanlar, shuningdek yiqilgan fanlar ro‘yxati.
-
-### 3. Dars Jadvali
-- **Bugungi**, **Ertangi**, **Haftalik** jadval va **Kunni tanlash** imkoniyati.
-- 1-guruh va 2-guruhga bo‘lingan holda fan nomi, mashg‘ulot turi (Laboratoriya / Seminar / Ma'ruza), auditoriya va o‘qituvchi ismi.
-- **Guruhim** va **Chiqish** tugmalari.
+</div>
 
 ---
 
-## Botdan skrinshotlar
+## 🌟 Loyiha haqida
 
-| Bosh portal menyusi | Kunlik va semestr davomati |
+**HEMIS Yagona Talabalar Portali (`@iiau_talaba_bot`)** — bu uchta alohida modulni bitta tezkor va qulay Telegram bot ichiga birlashtirgan tizim. Endi kerakli ma'lumotni topish uchun turli sahifalarga kirish shart emas — talaba istalgan vaqtda `/start` buyrug‘i yoki **«🏠 Bosh portalga qaytish»** tugmasi orqali bo‘limlar o‘rtasida bir soniyada o‘tishi mumkin:
+
+> 🎓 **1-Bo‘lim:** Davomat va Semestr (`iroda_hems`)  
+> 📊 **2-Bo‘lim:** Baholar va Analitika (`muslima_hems`)  
+> 📅 **3-Bo‘lim:** Dars Jadvali (`nigina_hems`)
+
+---
+
+## ✨ Asosiy imkoniyatlar
+
+| Bo‘lim | Imkoniyatlar |
+| :--- | :--- |
+| **🎓 1. Davomat va Semestr** | • Semestr bo‘yicha umumiy va **fanlar kesimidagi** qoldirilgan dars soatlari<br>• **Kunlik davomat:** *Bugun*, *Kecha*, *Oxirgi 7 kun* yoki istalgan sanani kiritib tekshirish<br>• Har bir oynada **«🏠 Bosh portalga qaytish»** tugmasi |
+| **📊 2. Baholar va Analitika** | • HEMIS tizimiga xavfsiz kirish va 1–5 semestrlar bo‘yicha **JN, ON, YN, UM, Baho** ballari<br>• **`matplotlib`** yordamida semestrlar bo‘yicha **GPA o‘sish dinamikasi** va **baholar taqsimoti** grafiklari<br>• Umumiy analitika: kredit bo‘yicha GPA, eng kuchli/zaif va yiqilgan fanlar ro‘yxati |
+| **📅 3. Dars Jadvali** | • *Bugungi*, *Ertangi*, *Haftalik* jadval hamda *Kunni tanlash* imkoniyati<br>• **1-guruh** va **2-guruh** kesimida fan nomi, turi, auditoriya va o‘qituvchi ismi<br>• *Guruhim* va *Chiqish* tugmalari |
+
+---
+
+## 📸 Botdan skrinshotlar
+
+<div align="center">
+
+| 🏠 Bosh portal menyusi | 🎓 Kunlik va semestr davomati |
 | :---: | :---: |
-| <img src="screenshots/menu.png" width="420"/> | <img src="screenshots/attendance.png" width="420"/> |
+| <img src="https://github.com/user-attachments/assets/302b0f81-2185-4483-8307-084cf2151020" width="430" alt="Bosh portal menyusi"/> | <img src="https://github.com/user-attachments/assets/b8f59d68-f4c8-4640-8046-0b9807a526db" width="430" alt="Kunlik davomat"/> |
 
-| 5-semestr baholari (JN / ON / YN) | GPA grafiki va Umumiy analitika |
+| 📊 5-semestr baholari (JN / ON / YN) | 📈 GPA grafiki va Umumiy analitika |
 | :---: | :---: |
-| <img src="screenshots/grades.png" width="420"/> | <img src="screenshots/analytics.png" width="420"/> |
+| <img src="https://github.com/user-attachments/assets/ffef804a-39c5-49fe-ab39-148817f31310" width="430" alt="5-semestr baholari"/> | <img src="https://github.com/user-attachments/assets/5159666e-bd96-43ef-bd8a-74413aa9b844" width="430" alt="GPA grafiki va analitika"/> |
 
-| Bugungi dars jadvali (1/2-guruh) |
+| 📅 Bugungi dars jadvali (1/2-guruh) |
 | :---: |
-| <img src="screenshots/schedule.png" width="450"/> |
+| <img src="https://github.com/user-attachments/assets/1ecc9049-3477-4364-bf45-e2d3e4dd2858" width="480" alt="Bugungi dars jadvali"/> |
+
+</div>
 
 ---
 
-## Loyiha tuzilmasi
+## 📂 Loyiha tuzilmasi
 
 ```text
 hemis-unified-portal/
 ├── iroda_hems/          # 1-Bo'lim: Davomat va Semestr moduli
 ├── muslima_hems/        # 2-Bo'lim: Baholar, GPA va matplotlib analitika moduli
 ├── nigina_hems/         # 3-Bo'lim: Dars jadvali moduli
-├── main_bot.py          # Barcha bo'limlarni birlashtiruvchi asosiy bot va server
-├── requirements.txt     # Kerakli Python kutubxonalari (matplotlib va boshqalar)
+├── main_bot.py          # Barcha modullarni birlashtiruvchi asosiy bot va server
+├── requirements.txt     # Kerakli Python kutubxonalari (matplotlib va b.)
 └── .gitignore           # Git'ga yuklanmaydigan fayllar ro'yxati
